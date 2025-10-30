@@ -27,25 +27,6 @@ const reviews = [
 ]
 
 
-const review1 = [
-    {
-        name: 'sort-by'
-    },
-    {
-        name: 'svg-to-jsx'
-    },
-    {
-        name: 'svgo'
-    },
-    {
-        name: 'to-css-font-import'
-    },
-    {
-        name: 'to-typescript-defination'
-    }
-]
-
-
 const firstRow = reviews.slice(0, reviews.length / 2);
 const secondRow = reviews.slice(reviews.length / 2);
 

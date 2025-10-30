@@ -7,9 +7,7 @@ import { FaArrowCircleRight } from "react-icons/fa";
 import { Button } from "@/components/ui/button"
 import Header from "./component/header";
 import MarqueeDemo from "./component/marqueeDemo";
-import Card from "./component/card";
 import FeatureCard from "./component/featureCard";
-import IntroCardMarquee from "./component/introcardMarquee";
 import LastFooterCard from "./component/lastFooter";
 import Footer from "./component/footer";
 
@@ -59,7 +57,7 @@ export default function Home() {
               </div>
               <div className="pb-8 mt-6">
                 <p className="text-sm leading-none font-semibold text-zinc-200 pb-2">Customizable workflows</p>
-                <p className="text-sm font-normal text-zinc-400 leading-5 ">Tailor Specify to fit your team's unique workflow. No matter how specific your design and development processes are, our platform adapts to your needs. </p>
+                <p className="text-sm font-normal text-zinc-400 leading-5 ">Tailor Specify to fit your team&#39;s unique workflow. No matter how specific your design and development processes are, our platform adapts to your needs. </p>
               </div>
             </div>
             {/* todo : try to sink this with letter in the side */}
@@ -99,7 +97,7 @@ export default function Home() {
           <div className="pb-8 mx-auto  border-zinc-800 text-center flex flex-col justify-center items-center">
             <p className="text-xl leading-none font-semibold text-zinc-200 pb-2 ">Customizable Workflows</p>
             <p className="text-sm font-normal text-zinc-400 leading-5 max-w-xl mt-2 mb-10">
-              Tailor Specify to fit your team's unique workflow. No matter how specific your design and development processes are, our platform adapts to your needs.
+              Tailor Specify to fit your team&#39;s unique workflow. No matter how specific your design and development processes are, our platform adapts to your needs.
             </p>
             <div className=" rounded-2xl flex justify-center p-2">
               <video autoPlay loop className="rounded-2xl   w-auto md:max-w-2xl">
@@ -162,7 +160,7 @@ export default function Home() {
             <div className="pb-8 ">
               <p className="text-sm leading-none font-semibold text-zinc-200 pb-2">Get the support you need</p>
               <p className="text-sm font-normal text-zinc-400 leading-5 ">
-                We're here to help you to get the output you need. Feel free to challenge us if you think your output is not possible to generate!
+                We&#39;re here to help you to get the output you need. Feel free to challenge us if you think your output is not possible to generate!
               </p>
             </div>
           </div>

@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button"
 
-import { cn } from "@/lib/utils"
 import { Marquee } from "@/components/magicui/marquee";
 import mn1 from '../../../public/mn1.jpg'
 import mn2 from '../../../public/mn2.jpg'
@@ -78,7 +77,7 @@ export default function LastFooterCard() {
                         </div>
                         <div id="arvo-regular" className="text-zinc-300 font-arvo bg-[#2b2f30] pl-4">
                             <p><span className="text-zinc-500 pr-4 font-abel">01</span>:root  </p>
-                            <p><span className="text-zinc-500 pr-6 font-abel">02</span>  /* COLOR */ </p>
+                            <p><span className="text-zinc-500 pr-6 font-abel">02</span>  {"/* COLOR */"} </p>
                             <p><span className="text-zinc-500 pr-4 font-abel">03</span> --black: rgb(30, 33, 43);</p>
                             <p><span className="text-zinc-500 pr-4 font-abel">04</span> --blue: rgb(87, 124, 254); </p>
                             <p><span className="text-zinc-500 pr-4 font-abel">05</span>  --green: rgb(88, 205, 82);</p>
